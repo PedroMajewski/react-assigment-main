@@ -135,7 +135,3 @@ You can add animations and transitions to the application to enhance the user ex
 ### [ ] 9. Theme Switcher
 
 You can implement a theme switcher that allows the user to switch between light and dark themes. This can be done using styled-components' Theming capabilities or by using a state management solution to toggle between themes.
-
-## Delivery
-
-Please submit your completed assignment by sharing a link to a public GitHub repository containing your code. Make sure to include a README file with instructions on how to run the application and any additional notes you think are necessary.
